@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>東京旅遊導覽</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 封面 Hero -->
+<header class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-tag">TOKYO TRAVEL GUIDE</span>
+    <h1>東京旅遊導覽</h1>
+    <p>探索文化 · 景點 · 美食 · 城市魅力</p>
+  </div>
+</header>
+
+<!-- 分頁按鈕 -->
+<div class="tab-buttons">
+  <button onclick="showTab('spots')">熱門推薦景點</button>
+  <button onclick="showTab('foods')">人氣必吃美食</button>
+</div>
+
+<!-- 景點列表 -->
+<section id="spotListContainer">
+  <div class="card-container" id="spotList"></div>
+</section>
+
+<!-- 美食列表 -->
+<section id="foodListContainer" style="display:none;">
+  <div class="card-container" id="foodList"></div>
+</section>
+
+<!-- 詳細資訊區塊 -->
+<div class="detail" id="detailSection" style="display:none;">
+  <div class="detail-left">
+    <h3 id="spotName"></h3>
+    <img id="spotImage" src="" alt="圖片">
+    <p id="spotDesc" class="desc"></p>
+  </div>
+
+  <div class="detail-right">
+    <h4>🚇 如何抵達</h4>
+    <p id="spotAccess" class="access"></p>
+
+    <h4>📍 地圖位置</h4>
+    <iframe id="map" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</div>
+
+<footer>
+  東京旅遊導覽期末專題
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+

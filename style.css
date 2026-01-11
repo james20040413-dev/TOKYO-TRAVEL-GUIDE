@@ -1,0 +1,169 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.hero {
+  position: relative;
+  height: 85vh;
+  background: url("https://images.unsplash.com/photo-1549693578-d683be217e58") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 10%;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.65), rgba(0,0,0,0.25));
+}
+
+.hero-content {
+  position: relative;
+  max-width: 520px;
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.15);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin: 10px 0;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  color: #f0f0f0;
+}
+
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.tab-buttons button {
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+  background: #e60023;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab-buttons button:hover {
+  background: #ff4d5a;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px 10%;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+  cursor: pointer;
+  text-align: center;
+  transition: transform .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: #ffeaea;
+}
+
+.detail {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 30px;
+  padding: 0 10%;
+}
+
+.detail-left,
+.detail-right {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.detail h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.detail h4 {
+  margin: 20px 0 10px;
+  font-size: 1.1rem;
+  color: #e60023;
+}
+
+#spotImage {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+.desc {
+  line-height: 1.8;
+  color: #444;
+}
+
+.access {
+  background: #f6f6f6;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+iframe {
+  width: 100%;
+  height: 240px;
+  border-radius: 12px;
+  border: none;
+  margin-top: 10px;
+}
+
+footer {
+  background: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 900px) {
+  .detail {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
